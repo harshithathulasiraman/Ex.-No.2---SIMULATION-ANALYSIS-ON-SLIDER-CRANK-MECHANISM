@@ -23,27 +23,14 @@
 ###  2. At C, draw CB of length 20 mm inclined at 1200 
 ###  3. With B as centre, BA 60mm, draw an arc to cut the horizontal at A. Join BA to complete the configuration diagram 
 
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/0e905314-0fc5-4e13-a513-67c95aced702)
-
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/590ca17d-5a31-427c-816d-975478542bcd)
 
 
-## Velocity diagram
-###  Scale: 10 m/s = 100 mm (say) 
-###  1. The fixed point C appears as a stationary point in the velocity diagram 
-###  2. Draw the vector bc of length 100 mm, perpendicular to the crank CB from the configuration diagram 
-###  3. At b, draw a projection line perpendicular to AB from the configuration diagram 
-###  4. Draw a horizontal at c, meeting the projection from b at a. join ca to complete the velocity diagram.
-
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/23ca1772-5a92-4b8b-a8bc-e149da33d297)
-
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/d1412f9a-dcab-4433-a9a5-b5d6d19257b9)
-
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/b703f1f3-def1-4fd9-a9da-6b5c4d57b632)
-
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/188cba1a-fe54-4549-a6e5-3bb6b8d7b120)
 
 ## Output
+<img width="1582" height="571" alt="Screenshot 2026-12-05 153039" src="https://github.com/user-attachments/assets/ac3d4902-5a36-464f-bb61-5935fd92a0fe" />
+<img width="680" height="352" alt="Screenshot 2026-12-05 153032" src="https://github.com/user-attachments/assets/ee7939c7-fc56-483d-9f71-bc3128d868a9" />
+<img width="1076" height="601" alt="Screenshot 2026-12-05 153022" src="https://github.com/user-attachments/assets/cac9b32a-0725-4b62-aa31-84593cd981e7" />
+
 
 
 ### Name:
