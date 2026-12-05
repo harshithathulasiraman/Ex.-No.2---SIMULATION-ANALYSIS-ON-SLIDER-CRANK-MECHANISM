@@ -2,7 +2,7 @@
 
 ## DATE: 5/12/26
 
-## AIM:
+## AIM:To determine & simulate the displacement & velocity analysis for the given slider crank mechanism.
 ###   To determine & simulate the displacement & velocity analysis for the given slider crank mechanism. 
 ###   An engine mechanism is shown. The Crank CB = 200mm and the connecting rod BA = 600mm. In the position shown, the crankshaft has a speed of 50 rad/s and an angular acceleration of 800 rad/s2
 
@@ -33,8 +33,9 @@
 
 
 
-### Name:
-### Register Number: 
+### Name:Harshitha Thulasi Raman
+
+### Register Number: 26009876
 
 ## RESULT:
 ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
